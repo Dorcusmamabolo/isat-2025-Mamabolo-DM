@@ -1,0 +1,351 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+header{
+    position: relative;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/bgd.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    min-height: 100px;
+}
+body{
+    position: relative;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/bgd.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    min-height: 100px;
+}
+ul{
+    text-align: center;
+    list-style: none;
+    min-height: 40px;
+    margin-right: 60px;
+    font-size: 17px;
+}
+ul li{
+    display: inline-block;
+    
+    margin-top: 30px;
+}
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 5px 20px;
+    border: 1px solid transparent;
+    transition: 0.5s ease;
+}
+ul li a:hover{
+    background-color: #fff;
+    color: #000;
+    border-radius: 15px;
+
+}
+ul li.active a{
+    background-color: #fff;
+    color: #000;
+}
+.logo img{
+    float: left;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.main{
+    max-width: 1200px;
+    margin: auto;
+}
+.title{
+    position: absolute;
+    top: 46%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.title h1{
+    color: #fff;
+    font-size: 40px;
+    transition: 0.5s ease;
+}
+.button{
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.btn{
+    border: 1px solid #fff;
+    padding: 5px 20px;
+    color: #fff;
+    transition: 0.5 ease;
+    font-size: 18px;
+    text-decoration: none;
+    background: transparent;
+    transition: 0.5s ease;
+}
+.btn:hover{
+    background-color: #fff;
+    color: #000;
+    border-radius: 15px;
+}
+.sub-menu{
+    display: none;
+    top: 6%;
+    position: relative;
+
+}
+.sub-menu ul{
+    position: absolute;
+
+}
+.main ul li:hover .sub-menu{
+    display: block;
+    position: absolute;
+    background-color: rgb(0,45,117);
+    margin-top: 12px;
+    margin-left: -8px;
+}
+.main ul li:hover .sub-menu ul{
+    display: block;
+    margin: 6px;
+}
+.main ul li:hover .sub-men ul li{
+    width: 75px;
+    padding: 5px;
+    border-bottom: 1px #fff;
+    background: transparent;
+    transition: 0.4 ease;
+    text-align: left;
+    border-radius: 0px;
+}
+.subtitle {
+    color: #f5f5f5;
+    font-size: 18px;
+    text-align: center;
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.6);
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    max-width: 300px;
+    color: #fff;
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.feature-box img {
+    width: 75%;
+    height: 140px; 
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.feature-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+
+.feature-box p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.feature-box:hover {
+    transform: translateY(-8px);
+}
+
+.heading{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin: 20px auto;
+}
+.heading h1{
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 25px;
+    position: relative;
+}
+.heading h1::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    display: block;
+}
+.heading p{
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 35px;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+.about{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.about-img{
+    flex: 1;
+    margin-right: 40px;
+    overflow: hidden;
+}
+.about-img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: 0.5s ease;
+}
+
+.about-content{
+    flex: 1;
+    
+}
+.about-content h2{
+    font-size: 23px;
+}
+.about-content p{
+    font-size: 16px;
+    line-height: 1.5;
+    color: #fff;
+}
+.about-content .read-more{
+    background-color: #0033ff;
+    display: inline-block;
+    padding: 10px 20px;
+    color: #fff;
+    font-size: 19px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+    transition: 0.3s ease;
+}
+.about-content  .read-more:hover{
+    background-color:  #214bf6b8;
+}
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-wrapper {
+    flex: 1;
+}
+.blur-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    z-index: 1000;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.order-wrapper {
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 15px;
+    color: #fff;
+    backdrop-filter: blur(5px);
+}
+
+.order-wrapper h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.order-wrapper h3 {
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+
+.order-wrapper label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.order-wrapper input[type="text"],
+.order-wrapper input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+.checkbox-columns {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.checkbox-column {
+    flex: 1;
+}
+
+.checkbox-column label {
+    display: block;
+    font-weight: normal;
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+.total-box {
+    margin-top: 20px;
+    font-size: 18px;
+    background-color: #1e88e5;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+.btn-su{
+    display: block;
+    margin: 15px auto 0 auto; /* 30px top space, auto horizontal center */
+    padding: 10px 25px;
+    font-size: 18px;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: 0.4s ease;
+    cursor: pointer;
+    text-align: center;
+}
